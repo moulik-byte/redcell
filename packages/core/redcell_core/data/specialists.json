@@ -189,7 +189,6 @@
     "qwen/qwen3-embedding-4b": {"kind": "embedding", "price": {"per_million_input_tokens": 0.02}, "context": 32768, "dimension": 2560},
     "qwen/qwen3-embedding-8b": {"kind": "embedding", "price": {"per_million_input_tokens": 0.01}, "context": 40960, "dimension": 4096},
     "qwen/qwen3-tts-1.7b": {"kind": "speech", "price": {"per_million_chars": 20.0}, "voices": ["vivian", "serena", "uncle_fu", "dylan", "eric", "ryan", "aiden", "ono_anna", "sohee"], "formats": ["mp3", "pcm"]},
-    "recraft/recraft-v2": {"kind": "image", "price": {"per_million_image_tokens": 5.269461}},
     "recraft/recraft-v3": {"kind": "image", "price": {"per_million_image_tokens": 9.580838}},
     "recraft/recraft-v4": {"kind": "image", "price": {"per_million_image_tokens": 9.580838}},
     "recraft/recraft-v4-pro": {"kind": "image", "price": {"per_million_image_tokens": 59.88024}},
